@@ -33,8 +33,43 @@ The **Inventory** page shows every vehicle pulled in from your dealership's inve
 - Switch to a specific salesperson's feed to see only their inventory
 
 <Warning>
-  Changes you make in the dashboard filter view do not change what posts to Facebook Marketplace. To control posting, use the **Inventory** screen in the LocalShift Chrome extension.
+  Changes you make in the dashboard filter view do not change what posts to Facebook Marketplace. To control posting, use the **Inventory** screen in the LocalShift Chrome extension. To choose which vehicles post first, set up [posting order rules](#choose-which-vehicles-post-first).
 </Warning>
+
+## Choose which vehicles post first
+
+For locations that post to Facebook Marketplace, the **Inventory** page lists vehicles in the order they will post. A **Posting order** bar above the list shows the groups vehicles post in, from first to last, with how many vehicles are waiting in each.
+
+Admins of the dealership, Partners, and super admins can add up to five ranked rules. Vehicles that match rule 1 post before vehicles that match rule 2, and so on. Vehicles that match no rule still post afterwards, in your location's usual post priority order.
+
+Each rule can look at:
+
+- **Condition**: **New**, **Used**, or **Certified**
+- **Make**: one or more makes
+- **Year**: a range of model years
+- **Price**: a price range
+
+A vehicle matches a rule only when it meets every choice in that rule. Each rule needs at least one choice.
+
+<Steps>
+  <Step title="Open the posting order">
+    On the **Inventory** page, click **Choose what posts first** in the **Posting order** bar. If the location already has rules, the button reads **Edit posting order**.
+  </Step>
+  <Step title="Add your rules">
+    Click **Add a rule** and make your choices. Each rule shows how many vehicles it matches. Use the arrows to change a rule's rank, or remove a rule you no longer need.
+  </Step>
+  <Step title="Save">
+    Click **Save**. The **Posting order** bar and the list update to the new order.
+  </Step>
+</Steps>
+
+Vehicles marked **Post first** by hand still go ahead of every rule. Inside a rule, vehicles post in the location's usual order.
+
+When rules or hand-picked vehicles are in place, the list adds a **Posts** column. It shows **Picked** for vehicles marked **Post first**, **Rule 1** through **Rule 5** for vehicles a rule puts first, and **After rules** for everything else waiting to post. A dash means the vehicle is not waiting to post: it is already posted, not eligible, or marked do not post.
+
+### Give a rep their own list
+
+By default, every rep follows the dealership's list. To give one rep a different order, switch to **User Feed**, select the rep, and open the posting order. Choose **A list just for** the rep, add their rules, and save. A rep's own list replaces the dealership's list for that rep. The two lists are never combined.
 
 ## Tips for large inventories
 

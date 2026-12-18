@@ -33,7 +33,7 @@ The **Inventory** page shows every vehicle pulled in from your dealership's inve
 - Switch to a specific salesperson's feed to see only their inventory
 
 <Warning>
-  Changes you make in the dashboard filter view do not change what posts to Facebook Marketplace. To control posting, use the **Inventory** screen in the LocalShift Chrome extension.
+  Changes you make in the dashboard filter view do not change what posts to Facebook Marketplace. To turn posting on or off for a vehicle, use the **Inventory** screen in the LocalShift Chrome extension. To change the order vehicles post in, see [Choose which vehicles post first](#choose-which-vehicles-post-first).
 </Warning>
 
 ## Tips for large inventories
@@ -41,6 +41,29 @@ The **Inventory** page shows every vehicle pulled in from your dealership's inve
 - Combine multiple filters at once to drill down fast.
 - Click **Clear** next to **Filters** to uncheck every filter when you want to start over.
 - Use the search box to find a vehicle by stock number or VIN.
+
+## Choose which vehicles post first
+
+Admins can set the order LocalShift posts vehicles to Marketplace. The **Posting order** bar at the top of the **Inventory** page shows the current order. By default, the page lists vehicles in posting order.
+
+<Steps>
+  <Step title="Open the posting order editor">
+    On the **Inventory** page, click **Choose what posts first** in the **Posting order** bar. If the location already has rules, the button reads **Edit posting order**.
+  </Step>
+  <Step title="Add rules">
+    Click **Add a rule**. Each rule can match on **Condition**, **Make**, **Year**, and **Price**, and a vehicle must match every condition you set. You can add up to five rules. Vehicles matching rule 1 post before vehicles matching rule 2, and so on. Use the up and down arrows to reorder rules.
+  </Step>
+  <Step title="Choose the order for everything else">
+    Under **Then everything else**, choose the order for vehicles that match no rule: **Used inventory first**, **New inventory first**, **Most time on lot first**, **Least time on lot first**, or **Lowest price first**. LocalShift also uses this order for vehicles inside each rule.
+  </Step>
+  <Step title="Save">
+    Click **Save** and wait for the "Posting order saved" message.
+  </Step>
+</Steps>
+
+Vehicles a rep marks **Post first** in the Chrome extension still post ahead of every rule.
+
+If your location posts its inventory to every rep's profile, reps who follow the same list start from the same vehicles. With **Lowest price first**, **Most time on lot first**, or **Least time on lot first**, the editor warns that reps will post the same cars on the same day. To give one rep a different order, switch to that rep's feed, open the editor, and choose **A list just for** that rep. A rep's own list replaces the dealership's list for that rep.
 
 ## Choose which feed price to use
 
@@ -96,7 +119,7 @@ If the first photos in your feed aren't ones you want on Marketplace, use the **
     Enter a number in **Discard First X Images**. Enter `0` to keep every photo.
   </Step>
   <Step title="Save">
-    Save the location. The change takes effect on the next inventory sync. Inventory syncs nightly. To sync sooner, click the reload button next to **Last Sync** on the location's **Inventory** page. LocalShift then updates live Marketplace posts with the new photos.
+    Save the location. The change takes effect on the next inventory sync. Inventory syncs nightly. For many inventory sources, LocalShift also syncs during the day when your feed file changes. To sync sooner, click the reload button next to **Last Sync** on the location's **Inventory** page. LocalShift then updates live Marketplace posts with the new photos.
   </Step>
 </Steps>
 

@@ -59,11 +59,24 @@
       {
         "group": "Help",
         "pages": [
-          "faq",
-          "contact-support"
+          "faq"
         ]
       }
-    ]
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Contact support",
+          "icon": "headset",
+          "href": "/contact-support"
+        },
+        {
+          "anchor": "Call or text (435) 291-1432",
+          "icon": "phone",
+          "href": "tel:+14352911432"
+        }
+      ]
+    }
   },
   "logo": {
     "light": "https://framerusercontent.com/images/dqzNh0xmPpRvMtw9SZwnLQ2Iyw.svg",
@@ -73,8 +86,8 @@
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:support@localshift.io"
+        "href": "/contact-support",
+        "label": "Contact support"
       }
     ],
     "primary": {
